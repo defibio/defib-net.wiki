@@ -1,4 +1,4 @@
-# C#
+# C-Sharp
 Build the HeartbeatNET library in release mode and add heartbeatnet.dll as a refference in your project.
 
 ## Troubleshooting building
